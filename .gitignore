@@ -1,0 +1,33 @@
+PORT=5000
+CLIENT_URL=http://localhost:5173
+NODE_ENV=development
+MONGO_URI=mongodb+srv://Frigga:YOUR_PASSWORD@cluster0.wxawgvj.mongodb.net/cloudpulse?retryWrites=true&w=majority
+# Dependencies
+node_modules/
+client/node_modules/
+server/node_modules/
+
+# Environment variables
+.env
+.env.*
+!.env.example
+
+# Build files
+dist/
+build/
+
+# Testing
+coverage/
+
+# Logs
+*.log
+
+# IDE
+.vscode/
+.idea/
+
+# Temporary files
+.cache/
+*.tmp
+Thumbs.db
+.DS_Store
